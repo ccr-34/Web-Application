@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header id="top">
+        <h1>Shisir Giri</h1>
+        <p>Computer engineer student who loves bulding things for web</p>
+        <nav>
+            <a href="#about"About  |</a>
+            <a href="#education">Education  |</a>
+            <a href="#intrest">Intrest  |</a>
+            <a href="#contact">contact  </a>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About me:</h2>
+            <img src="image/profile.jpg" alt="photo" width="200">
+            <p>I am a third-year computer engineering student. I enjoy solving problem with code and I am learning web developnment this semister.In my free time I like music and football.</p>
+            <br>
+            <p>visit <a href="mdn web docs">MDN Web Docs</a>,my favourite place to learn HTML</p>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>level</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Nepal police School,Samakushi</td>
+                        <td>2078 BS</td>
+                    </tr>
+                    <tr>
+                        <td>SLC</td>
+                        <td>Nepal police school,Sanga</td>
+                        <td>2080 BS</td>
+                    </tr>
+                    <tr>
+                        <td>BCT</td>
+                        <td>advance collage</td>
+                        <td>2083 BS</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="intrest">
+            <h2>Intrest and Goal </h2>
+            <h3>My hobbies</h3>
+            <ul>
+                <li>playing football</li>
+                <li>Listening to music</li>
+                <li>Reading tech blogs</li>
+                <li>Photography</li>
+            </ul>
+            <h2>My goal this semester</h2>
+            <ol>
+                <li>Build my own protofolio website</li>
+                <li>learn javascript properly</li>
+                <li>Finish the web project on time</li>
+            </ol>
+        </section>
+        <section id="contact">
+            <h2>Contact me </h2>
+            <form>
+                <label for="name">Full name:</label>
+                <input type="text" id="name" atr="name">
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" name="email" >
+                <br>
+                <label for=""phone">Phone(10 digit):</label>
+                <input type="tel" id="phone" name=""phone" pattern="[0-9]{10}">
+                <br>
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">other</label>
+                </fieldset>
+                <label for="program">Program</label>
+                <select id="program" name="program">
+                    <option value="">---select---</option>
+                    <option value="Bct">Bct</option>
+                    <option value="Bei">BEI</option>
+                    <option value="civil">civil</option>
+                </select>
+                <fieldset>
+                    <legend>Intrests</legend>
+                    <input type="checkbox" id="web dev" name="web dev" value="web dev">
+                    <label for="web dev">Web developnment</label>
+                    <input type="checkbox" id="ai" name="ai" value="ai">
+                    <label for="ai">AI</label>
+                    <input type="checkbox" id="network" name="network" value="network">
+                    <label for="network">Network</label>
+                    
+                </fieldset>
+               <label>Message:</label>
+               <br>
+               <textarea id="message" name="message" rows="4" cols="40"></textarea> 
+               <br>
+               <button type="submit">Send</button>
+
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Shisir Giri |<a href="#top">Back to top</a></p>
+    </footer>
+</body>
+</html>
