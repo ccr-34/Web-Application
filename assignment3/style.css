@@ -1,0 +1,115 @@
+
+* {
+  box-sizing: border-box;
+}
+/* border-box on everything such that padding and borders stay inside the width,
+   which helps prevent a sideways scrollbar */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;    /* font family=Arial with fallbacks=sans-serif */
+  background-color: #bcd6f5;                  /* page colour */
+  color: #1f2a3c;                            /* text colour */
+  
+}
+   
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+/*images never grow wider than their card and keep their proportions */
+
+.header {
+  background-color: #081222;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+
+
+nav{
+  display: flex;               /* flex goes on the parent of the links */
+  flex-direction: column;      /* stack the links vertically */
+  align-items: center;         /* centre them horizontally */
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;       /* remove underlines */
+  padding: 8px 16px;           /* space around each link */
+  border-radius: 4px;
+  
+}
+
+/* Hover effectfor nav*/
+nav a:hover {
+  background-color: #f2c14e;
+  color: #1f3a63;
+}
+
+
+
+h2 {
+  color: #1f3a63;
+}
+
+
+.grid {
+  display: grid;                   /* grid goes on the div around the cards */
+  grid-template-columns: 1fr;      /* one column */
+  gap: 16px;                       /* space between the cards */
+}
+
+/* Cards has border, rounded corners and padding */
+.grid article {
+  background-color: #ffffff;
+  border: 1px solid #11cf21;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Make pictures fit inside their cards */
+.grid article img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+
+.grid article h3 {
+  margin: 10px 0 4px;
+  color: #1f3a63;
+  font-size: 1rem;
+}
+
+.grid article p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+
+
+footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 16px;
+}
+
+
+
+/*if screen size more than 768px*/
+@media (min-width: 768px) {
+
+  /* Nav: links sit in a row with a gap between them */
+  nav {
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
